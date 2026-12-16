@@ -1,0 +1,8 @@
+instruction,category,predicted,confidence,routed
+Kisi se directly baat karne me help kar sakte ho kya?,CONTACT,ACCOUNT,0.342,Human review
+"Mera order kab tak deliver hoga, kaise check karu?",DELIVERY,ORDER,0.997,Auto-route
+Mujhe check karna hai mera product kab tak aayega.,DELIVERY,ORDER,0.948,Auto-route
+"Package pahunchne me kitna time lagega, ye kahan dekh sakta hu?",DELIVERY,CONTACT,0.639,Auto-route
+"Mera order kitne din me aa jayega, please check karne me help karo.",DELIVERY,ORDER,0.995,Auto-route
+Order kab tak milega? Expected time dekhne me help karo.,DELIVERY,ORDER,1.0,Auto-route
+"Maine is order ke liye ₹1,299 pay kiye the, mujhe refund chahiye.",REFUND,ORDER,0.521,Auto-route

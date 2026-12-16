@@ -1,0 +1,6 @@
+# Slim runtime dependencies for Vercel (no pandas / matplotlib / streamlit / notebooks).
+# For local training, notebooks and the Streamlit demo use:  pip install -r requirements-dev.txt
+scikit-learn==1.9.1
+scipy
+numpy
+joblib

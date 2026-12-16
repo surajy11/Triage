@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#475569"/></marker></defs>
+<rect width="900" height="520" fill="#f8fafc"/>
+<text x="450" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2933">ShopSphere + Confidence-Aware Support Ticket Triage</text>
+<rect x="30" y="70" width="170" height="150" rx="12" fill="#e3f0f8" stroke="#1f5f8b"/><text x="115" y="95" text-anchor="middle" font-weight="700">Browser</text>
+<text x="115" y="125" text-anchor="middle">Customer website</text><text x="115" y="147" text-anchor="middle">Admin dashboard</text><text x="115" y="180" text-anchor="middle" fill="#475569">127.0.0.1:8000</text>
+<rect x="270" y="55" width="290" height="260" rx="12" fill="#fff" stroke="#1f5f8b" stroke-width="2"/><text x="415" y="80" text-anchor="middle" font-weight="700">Web application (shop.server)</text>
+<rect x="290" y="95" width="120" height="44" rx="8" fill="#e6f4ef" stroke="#2e7d6b"/><text x="350" y="122" text-anchor="middle">customer.py</text>
+<rect x="420" y="95" width="120" height="44" rx="8" fill="#e6f4ef" stroke="#2e7d6b"/><text x="480" y="122" text-anchor="middle">help_center.py</text>
+<rect x="290" y="150" width="120" height="44" rx="8" fill="#fff1d6" stroke="#d98206"/><text x="350" y="177" text-anchor="middle">admin.py</text>
+<rect x="420" y="150" width="120" height="44" rx="8" fill="#fff1d6" stroke="#d98206"/><text x="480" y="177" text-anchor="middle">api.py (JSON)</text>
+<rect x="290" y="210" width="250" height="44" rx="8" fill="#eee6fa" stroke="#5b3a99"/><text x="415" y="230" text-anchor="middle">orders.py: cart, checkout, cancel rules</text><text x="415" y="246" text-anchor="middle">support.py: tickets and routing</text>
+<rect x="290" y="265" width="250" height="36" rx="8" fill="#eceff3" stroke="#64748b"/><text x="415" y="288" text-anchor="middle">ml_client.py (validates answers)</text>
+<rect x="640" y="70" width="230" height="90" rx="12" fill="#fde4e1" stroke="#c0392b"/><text x="755" y="98" text-anchor="middle" font-weight="700">SQLite database</text><text x="755" y="120" text-anchor="middle">users, products, orders,</text><text x="755" y="138" text-anchor="middle">tickets, replies, audit logs</text>
+<rect x="270" y="370" width="290" height="125" rx="12" fill="#fff" stroke="#2e7d6b" stroke-width="2"/><text x="415" y="395" text-anchor="middle" font-weight="700">ML service (shop.ml_service)</text><text x="415" y="418" text-anchor="middle">POST /predict · GET /health</text><text x="415" y="440" text-anchor="middle" fill="#475569">127.0.0.1:8001</text>
+<text x="415" y="465" text-anchor="middle">calls the existing src.predict.predict_ticket</text><text x="415" y="483" text-anchor="middle" fill="#475569">unchanged project code</text>
+<rect x="640" y="370" width="230" height="125" rx="12" fill="#e6f4ef" stroke="#2e7d6b"/><text x="755" y="395" text-anchor="middle" font-weight="700">Existing ML project</text>
+<text x="755" y="420" text-anchor="middle">TF-IDF + Logistic Regression</text><text x="755" y="438" text-anchor="middle">temperature scaling (T = 0.313)</text><text x="755" y="456" text-anchor="middle">11 thresholds, team map, rules</text><text x="755" y="478" text-anchor="middle" fill="#475569">models/*.joblib and *.json</text>
+<rect x="640" y="200" width="230" height="110" rx="12" fill="#eef3f8" stroke="#5b7db1"/><text x="755" y="226" text-anchor="middle" font-weight="700">Offline evaluation files</text><text x="755" y="250" text-anchor="middle">reports/*.csv, figures/*.png</text><text x="755" y="270" text-anchor="middle">read by the ML analytics page</text><text x="755" y="290" text-anchor="middle" fill="#475569">not live performance</text>
+<line x1="200" y1="145" x2="268" y2="145" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<line x1="560" y1="115" x2="638" y2="115" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<line x1="415" y1="302" x2="415" y2="368" stroke="#475569" stroke-width="2" marker-end="url(#a)"/><text x="425" y="340" fill="#475569">REST / JSON</text>
+<line x1="560" y1="432" x2="638" y2="432" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<line x1="560" y1="170" x2="638" y2="230" stroke="#475569" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#a)"/>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "ACCOUNT": 0.5,
+  "CANCEL": 0.5,
+  "CONTACT": 0.5,
+  "DELIVERY": 0.5,
+  "FEEDBACK": 0.5,
+  "INVOICE": 0.5,
+  "ORDER": 0.5,
+  "PAYMENT": 0.5,
+  "REFUND": 0.5,
+  "SHIPPING": 0.5,
+  "SUBSCRIPTION": 0.5
+}

@@ -1,0 +1,155 @@
+instruction,category
+what do i have to do to close my standard account,ACCOUNT
+how can I switch to the freemium account?,ACCOUNT
+i need a {{Account Type}} account could i openm it,ACCOUNT
+i need assistance creating a {{Account Type}} account,ACCOUNT
+I try to change the fucking personal details,ACCOUNT
+I do not know how I can cancel the standard acconut,ACCOUNT
+I do not know what to do to inform of issues with a sign-up,ACCOUNT
+"I ain't registered, how to open a standard account with you?",ACCOUNT
+how do i inform of a problem with registrations,ACCOUNT
+opening new platinum account,ACCOUNT
+"I no longer make use of my pro account, I try to delete it",ACCOUNT
+i lost the pass of my user how do i recover it,ACCOUNT
+"I have got to edit my bloody user, how could I do it?",ACCOUNT
+change to freemium account,ACCOUNT
+can uhelp me seeing the termination fee,CANCEL
+"I have to check the early exit charge, I need help",CANCEL
+where to see the cancellation fee?,CANCEL
+i dont know whag i have to do to see the termination penalty,CANCEL
+how can I checkthe cancellation charges?,CANCEL
+I want assistance seeing the early termination fees,CANCEL
+I  want help checking the early exit penalties,CANCEL
+how do i see the withdrawal fees,CANCEL
+I have got to check the early exit fee,CANCEL
+i want assistance seeing the withdrawal penalties,CANCEL
+can uhelp me seeing the withdrawal charge,CANCEL
+assistance checking the early termination fees,CANCEL
+canuhelp me to see the cancellation penalty,CANCEL
+i want help seeing the early exit penalties,CANCEL
+want assisance to speak with an operator,CONTACT
+I don't know how I can talk to cstomer support,CONTACT
+can I chat with a live agent?,CONTACT
+I don't know what to do to talk with someone,CONTACT
+I want help to talk to a person,CONTACT
+how could I speak to an agent?,CONTACT
+can you help me to talk to somebody?,CONTACT
+I don't know what to do to chat with somebody,CONTACT
+want assistance to contact an person,CONTACT
+help me contacting customer assistance,CONTACT
+help me to speak with customer assistance,CONTACT
+I do not know how I can speam with customer support,CONTACT
+I want help to see what hours I can call customer assistance,CONTACT
+do you have a toll-free customer assistance phone no?,CONTACT
+can I check when will my purchase arrive?,DELIVERY
+can you help me see what shipping options I have?,DELIVERY
+help me to check when will my article arrive,DELIVERY
+i have to see how long it takes for the package to arrive,DELIVERY
+"I have got to see the methods for shipment, how do I do it?",DELIVERY
+how can I see what delivery options you offer?,DELIVERY
+help to see how soon can I expect my order,DELIVERY
+where do I check when will my purchase arrive?,DELIVERY
+can ya help me to see what shipment options i have,DELIVERY
+want help seeing how soon can i xepect my item,DELIVERY
+show the available methods for shipment,DELIVERY
+how can I see what shipping methods are there?,DELIVERY
+"I need to check how long the shipment takes, how do I do it?",DELIVERY
+assistance to see when will my product arrive,DELIVERY
+I want assistance to lodge a customer reclamation,FEEDBACK
+can i make a consumer reclamation,FEEDBACK
+can uhelp me lodge a claim against ur business,FEEDBACK
+ya have a section to send a comment for ur services,FEEDBACK
+how do I file a consumer complaint against your company?,FEEDBACK
+I don't know how to make a complaint against your company,FEEDBACK
+want assistance to write an opinion about ur productd,FEEDBACK
+I need to write a comment for your company,FEEDBACK
+I call to lodge a consumer reclamation against your company,FEEDBACK
+help writing a review for your company,FEEDBACK
+i want assistance to write an opinion about a service,FEEDBACK
+I do not know how to leave a review about a product,FEEDBACK
+I call to write a bloody opinion for a product,FEEDBACK
+help filing a consumer complaint against ur business,FEEDBACK
+I don't know what I have to do to get the invoice #85632,INVOICE
+i have to look for the bill from ten months ago,INVOICE
+I don't know how I could look for invoice #85632,INVOICE
+i want help to locate my bills from {{Person Name}},INVOICE
+i do not knwo how i can check bill #37777,INVOICE
+is it possible to take a quick look at my billl #85632,INVOICE
+how to locate bill #00108?,INVOICE
+what do i have todo to find invoice #37777,INVOICE
+i cannot find the invoice from {{Person Name}} find it for me,INVOICE
+i need assistance getting my invoice #12588,INVOICE
+I have to locate my invoice #37777,INVOICE
+I do not know what I need to do to download my bill #85632,INVOICE
+how to get my goddamn invoices from {{Person Name}}?,INVOICE
+what do I need to do to check my bill from {{Person Name}}?,INVOICE
+I want to switch an article of purchase {{Order Number}},ORDER
+I can't remove some articles from purchase {{Order Number}},ORDER
+what do I have to do to acquire several products?,ORDER
+can uhelp me to locate order {{Order Number}},ORDER
+"I need to acquire some of your item, help me",ORDER
+can you help me purchasing a damn item?,ORDER
+I want help acquiring a product,ORDER
+can ya help  me remove some products from order {{Order Number}},ORDER
+iwant assistance canceling order {{Order Number}},ORDER
+I don't know what to do to cancel order {{Order Number}},ORDER
+i do not know how i cancheck the eta of purchase {{Order Number}},ORDER
+where do I shop a few of your article?,ORDER
+show me purchase {{Order Number}} status,ORDER
+can ushow me the status of purchase {{Order Number}},ORDER
+can ya help me to see what payment options ya accept,PAYMENT
+i dont know how i can notify of issues with online payments,PAYMENT
+wanna see  the payment methods help me,PAYMENT
+can uhelpme informing of a problem with payments,PAYMENT
+where to notify of a trouble with online payments,PAYMENT
+is it possible to notify of an error with payment,PAYMENT
+where could I notify of a payment issue?,PAYMENT
+is it possible to report errors with payments?,PAYMENT
+what do I need to do to inform of isues with payments?,PAYMENT
+I need assistance to notify of a payment error,PAYMENT
+I do not know what I need to do to inform of a payment issue,PAYMENT
+I need help notifying of issues with online payment,PAYMENT
+I need help listing your payment modalities,PAYMENT
+I'm trying to inform of an issue with payments,PAYMENT
+assistance to see my compensation status,REFUND
+"I need to see your money back guarantee, how do I do it?",REFUND
+help me to check your reimbursement policy,REFUND
+show me in what casescan i request my money back,REFUND
+is it possible to check the status of the rebate?,REFUND
+see in what situations can I ask for a refund,REFUND
+where can I check if there are any news on the rebate?,REFUND
+"I paid {{Currency Symbol}}{{Refund Amount}} for this order, I have got to get a rebate",REFUND
+where can I ask for restitutions of my money?,REFUND
+I want to see in what cases can I ask to be reimbursed,REFUND
+"I have got to track the restitution, how can I do it?",REFUND
+help me obtain a compensation of money,REFUND
+assistance to receive reimbursements,REFUND
+I want to see in what cases can I ask for refunds,REFUND
+need to set my new delivery address up,SHIPPING
+why I cannot set the new shipping address valid up,SHIPPING
+I cannot submit my shipping address,SHIPPING
+i need assistance entering a secondary delivery address,SHIPPING
+i do not know how i can set up my new deilvery address,SHIPPING
+i wajt help modifying the shipping address,SHIPPING
+I want help setting up the delivery address,SHIPPING
+where do i edit my delivery address,SHIPPING
+assistance setting up a delivery address,SHIPPING
+can you help me to set up a different delivery address?,SHIPPING
+troubles setting up the secondary shipping address,SHIPPING
+i need assistance trying to edit my delivery address,SHIPPING
+i have to enter a different delivery address,SHIPPING
+need help editing m address,SHIPPING
+tell me about cancel my company newsletter subscription,SUBSCRIPTION
+help to receive the corporate newsletter,SUBSCRIPTION
+tell me about cancelping the company newsletter subscription,SUBSCRIPTION
+where to unsubscribe from the fucking corporate newsletter,SUBSCRIPTION
+wanna know more about thesubscription to ur newsletter,SUBSCRIPTION
+I want help cancelling the newsletter subscripotion,SUBSCRIPTION
+can uhelp me unsubscribing from the company newsletter,SUBSCRIPTION
+i do not know what  i need to do to receive the newsletter,SUBSCRIPTION
+tell me about cancelling the subscription to your newsletter,SUBSCRIPTION
+need to receive the newsletter can ya help me,SUBSCRIPTION
+I need to cancel the company newsletter subscription,SUBSCRIPTION
+I have got to cancel my subscription to your newsletter,SUBSCRIPTION
+wanna know about the company newsletter subscription,SUBSCRIPTION
+see the status of my newsletter subscription,SUBSCRIPTION

@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b9ca4"/>
+      <stop offset="32%" stop-color="#60737c"/>
+      <stop offset="68%" stop-color="#364952"/>
+      <stop offset="100%" stop-color="#19262b"/>
+    </linearGradient>
+    <linearGradient id="mtnFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b4d55"/>
+      <stop offset="100%" stop-color="#223036"/>
+    </linearGradient>
+    <linearGradient id="mtnMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a3a40"/>
+      <stop offset="100%" stop-color="#162125"/>
+    </linearGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#e3ecef" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#b6c7ce" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#7c919a" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a5b8bf" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#9cb0b8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2a3c42" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2f434a"/>
+      <stop offset="40%" stop-color="#1c2c31"/>
+      <stop offset="100%" stop-color="#0f191c"/>
+    </linearGradient>
+    <linearGradient id="ridgeForest" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b2b27"/>
+      <stop offset="100%" stop-color="#0d1714"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="48%" r="68%">
+      <stop offset="40%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#081014" stop-opacity="0.58"/>
+    </radialGradient>
+    <filter id="blurSoft" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="blurFine" x="-5%" y="-5%" width="110%" height="110%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <!-- Reusable evergreen pine tree silhouette -->
+    <g id="pine">
+      <polygon points="0,-120 -18,-78 -7,-78 -26,-38 -11,-38 -34,4 -14,4 -40,48 -6,48 -6,75 6,75 6,48 40,48 14,4 34,4 11,-38 26,-38 7,-78 18,-78"/>
+    </g>
+    <g id="pineSlim">
+      <polygon points="0,-135 -13,-90 -5,-90 -20,-45 -8,-45 -26,0 -10,0 -32,48 -4,48 -4,80 4,80 4,48 32,48 10,0 26,0 8,-45 20,-45 5,-90 13,-90"/>
+    </g>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1600" height="900" fill="url(#sky)"/>
+
+  <!-- Far hazy range -->
+  <polygon points="-40,360 110,125 220,210 340,70 470,185 600,48 745,195 890,55 1030,175 1170,38 1310,165 1445,82 1640,245 1640,560 -40,560" fill="url(#mtnFar)"/>
+
+  <!-- Snow & glacier highlights on far peaks -->
+  <polygon points="340,70 302,165 365,152 390,198 440,175 412,132" fill="url(#snow)"/>
+  <polygon points="600,48 530,168 595,148 640,210 708,185 665,120" fill="url(#snow)"/>
+  <polygon points="890,55 835,165 898,150 932,195 990,160 945,112" fill="url(#snow)"/>
+  <polygon points="1170,38 1110,152 1178,136 1218,188 1280,154 1232,102" fill="url(#snow)"/>
+  <polygon points="1445,82 1392,165 1455,158 1495,195 1545,168" fill="url(#snow)"/>
+  <polygon points="110,125 55,220 120,205 165,245 190,192" fill="url(#snow)" opacity="0.75"/>
+
+  <!-- Midground craggy mountain mass -->
+  <polygon points="-40,430 160,235 310,330 485,180 650,295 815,155 980,275 1145,190 1330,295 1510,205 1640,295 1640,660 -40,660" fill="url(#mtnMid)"/>
+  <polygon points="485,180 432,265 495,252 535,305 588,270" fill="url(#snow)" opacity="0.55"/>
+  <polygon points="815,155 758,248 820,232 872,285 918,242" fill="url(#snow)" opacity="0.65"/>
+  <polygon points="1145,190 1098,262 1152,250 1192,285 1232,254" fill="url(#snow)" opacity="0.45"/>
+
+  <!-- Rolling valley mist layer 1 -->
+  <ellipse cx="420" cy="340" rx="540" ry="75" fill="#9fb4bc" opacity="0.22" filter="url(#blurSoft)"/>
+  <ellipse cx="1180" cy="360" rx="560" ry="80" fill="#9fb4bc" opacity="0.20" filter="url(#blurSoft)"/>
+  <rect x="0" y="290" width="1600" height="220" fill="url(#mist)"/>
+
+  <!-- Distant forested ridge (right & center) -->
+  <path d="M520,560 Q720,440 940,465 T1360,420 T1640,455 L1640,700 L520,700 Z" fill="#1e2d2c" opacity="0.9"/>
+  <path d="M760,575 Q980,485 1190,515 T1640,475 L1640,720 L760,720 Z" fill="#162423"/>
+
+  <!-- Alpine lake on lower right -->
+  <polygon points="820,690 1640,655 1640,900 720,900" fill="url(#lake)"/>
+  <!-- Subtle water mist & sky shimmer -->
+  <ellipse cx="1280" cy="740" rx="340" ry="18" fill="#88a3ab" opacity="0.16" filter="url(#blurFine)"/>
+  <line x1="980" y1="775" x2="1490" y2="775" stroke="#a6bec6" stroke-width="2" stroke-opacity="0.22"/>
+  <line x1="1060" y1="802" x2="1560" y2="802" stroke="#a6bec6" stroke-width="1.5" stroke-opacity="0.16"/>
+  <line x1="920" y1="835" x2="1380" y2="835" stroke="#a6bec6" stroke-width="1.5" stroke-opacity="0.12"/>
+
+  <!-- Soft valley mist over tree line -->
+  <ellipse cx="760" cy="540" rx="680" ry="65" fill="#8fa4ad" opacity="0.16" filter="url(#blurSoft)"/>
+
+  <!-- Midground pine ridge on left -->
+  <path d="M-40,630 Q180,500 410,555 T860,645 L860,900 L-40,900 Z" fill="url(#ridgeForest)"/>
+
+  <!-- Pine tree clusters on left & midground -->
+  <g fill="#121e1b" opacity="0.95">
+    <use href="#pineSlim" transform="translate(65,375) scale(1.6)"/>
+    <use href="#pine" transform="translate(155,310) scale(2.1)"/>
+    <use href="#pineSlim" transform="translate(240,395) scale(1.7)"/>
+    <use href="#pine" transform="translate(310,455) scale(1.5)"/>
+    <use href="#pineSlim" transform="translate(390,415) scale(1.85)"/>
+    <use href="#pine" transform="translate(465,495) scale(1.4)"/>
+    <use href="#pineSlim" transform="translate(540,545) scale(1.25)"/>
+    <use href="#pine" transform="translate(610,585) scale(1.1)"/>
+  </g>
+
+  <!-- Right bank dark evergreen treeline -->
+  <g fill="#111d1a" opacity="0.92">
+    <use href="#pineSlim" transform="translate(1040,595) scale(0.95)"/>
+    <use href="#pine" transform="translate(1110,605) scale(0.85)"/>
+    <use href="#pineSlim" transform="translate(1195,585) scale(1.0)"/>
+    <use href="#pine" transform="translate(1285,575) scale(1.1)"/>
+    <use href="#pineSlim" transform="translate(1365,560) scale(1.15)"/>
+    <use href="#pine" transform="translate(1445,575) scale(1.05)"/>
+    <use href="#pineSlim" transform="translate(1530,545) scale(1.25)"/>
+  </g>
+
+  <!-- Foreground dark silhouettes (bottom-left & edges) -->
+  <g fill="#0b1312">
+    <use href="#pine" transform="translate(20,560) scale(2.6)"/>
+    <use href="#pineSlim" transform="translate(120,620) scale(2.3)"/>
+    <use href="#pine" transform="translate(225,680) scale(2.0)"/>
+    <use href="#pineSlim" transform="translate(335,735) scale(1.75)"/>
+    <use href="#pine" transform="translate(450,785) scale(1.55)"/>
+    <use href="#pineSlim" transform="translate(565,830) scale(1.3)"/>
+    <path d="M-20,760 Q210,705 460,795 T940,875 L940,920 L-20,920 Z"/>
+    <path d="M1240,860 Q1410,805 1620,835 L1620,920 L1240,920 Z"/>
+  </g>
+
+  <!-- Atmospheric vignette -->
+  <rect width="1600" height="900" fill="url(#vignette)"/>
+</svg>

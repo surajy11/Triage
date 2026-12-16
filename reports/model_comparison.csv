@@ -1,0 +1,5 @@
+model,dataset,accuracy,macro_f1,ece_uncalibrated,train_seconds
+TF-IDF + Logistic Regression,english_test,0.9972,0.9975,0.0783,0.6
+TF-IDF + Logistic Regression,hinglish_test,0.9545,0.9535,0.0878,0.6
+TF-IDF + Random Forest,english_test,0.9967,0.9966,0.0489,1.1
+TF-IDF + Random Forest,hinglish_test,0.9481,0.9466,0.1055,1.1

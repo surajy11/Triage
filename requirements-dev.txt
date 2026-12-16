@@ -1,0 +1,11 @@
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
+joblib
+streamlit
+ipykernel        # needed to run the notebooks in VS Code / Jupyter
+# optional, only for the sentence-embedding comparison:
+# sentence-transformers

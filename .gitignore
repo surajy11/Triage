@@ -1,0 +1,8 @@
+# Vercel deployment: models/ and shop/data/shop.db MUST be uploaded, so they are not ignored here.
+.venv/
+__pycache__/
+*.pyc
+.env
+shop/.env
+.vercel/
+data/raw/

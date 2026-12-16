@@ -1,0 +1,155 @@
+instruction,category,clean_text
+"Apna standard account band karna hai, kya process hai?",ACCOUNT,apna standard account band karna hai kya process hai
+Freemium account me switch kaise kar sakta hu?,ACCOUNT,freemium account me switch kaise kar sakta hu
+"Mujhe savings account chahiye, kya main open kar sakta hu?",ACCOUNT,mujhe savings account chahiye kya main open kar sakta hu
+"Premium account banane me help chahiye, kaise create karu?",ACCOUNT,premium account banane me help chahiye kaise create karu
+"Yaar meri personal details change karni hain, kaise karu?",ACCOUNT,yaar meri personal details change karni hain kaise karu
+Standard account cancel karna hai but samajh nhi aa raha kaise hoga.,ACCOUNT,standard account cancel karna hai but samajh nahi aa raha kaise hoga
+"Signup karte time issue aa raha hai, iski complaint kahan karu?",ACCOUNT,signup karte time issue aa raha hai iski complaint kahan karu
+"Abhi register nahi hu, aapke yaha standard account kaise kholun?",ACCOUNT,abhi register nahi hu aapke yaha standard account kaise kholun
+"Registration me problem hai, aapko kaise inform karu?",ACCOUNT,registration me problem hai aapko kaise inform karu
+Platinum account open karwana hai.,ACCOUNT,platinum account open karwana hai
+"Mera pro account ab use nahi karta, ise delete karna hai. Process batao.",ACCOUNT,mera pro account ab use nahi karta ise delete karna hai process batao
+"User ka password bhul gaya hu, recover kaise kar sakta hu?",ACCOUNT,user ka password bhul gaya hu recover kaise kar sakta hu
+"Mujhe apna user account edit karna hai, kaise hoga?",ACCOUNT,mujhe apna user account edit karna hai kaise hoga
+"Account ko freemium me change karna hai, steps kya hain?",ACCOUNT,account ko freemium me change karna hai steps kya hain
+Cancellation fee kahan check kar sakta hu? Help kar do.,CANCEL,cancellation fee kahan check kar sakta hu help kar do
+"Early exit charge dekhna hai, please bata sakte ho kaise check karu?",CANCEL,early exit charge dekhna hai please bata sakte ho kaise check karu
+"Cancel karne ka charge kitna hai, kaha dekhun?",CANCEL,cancel karne ka charge kitna hai kaha dekhun
+Termination penalty check karni hai but samajh nahi aa raha kahan milegi.,CANCEL,termination penalty check karni hai but samajh nahi aa raha kahan milegi
+Cancellation charges kaise check karu?,CANCEL,cancellation charges kaise check karu
+Early termination fees dekhne me help chahiye.,CANCEL,early termination fees dekhne me help chahiye
+Early exit penalty check karne me thodi help kar do.,CANCEL,early exit penalty check karne me thodi help kar do
+Withdrawal fees kahan check hoti hain?,CANCEL,withdrawal fees kahan check hoti hain
+"Early exit fee check karna hai, bata do please.",CANCEL,early exit fee check karna hai bata do please
+"Withdrawal penalty dekhni hai, help karoge?",CANCEL,withdrawal penalty dekhni hai help karoge
+Withdrawal charge check karne me help kar do na.,CANCEL,withdrawal charge check karne me help kar do na
+Early termination fees check karne ka tarika bata do.,CANCEL,early termination fees check karne ka tarika bata do
+"Cancellation penalty kitni hai, check karne me help chahiye.",CANCEL,cancellation penalty kitni hai check karne me help chahiye
+"Early exit penalty dekhni hai, kaise check karu?",CANCEL,early exit penalty dekhni hai kaise check karu
+"Kisi customer care wale se baat karni hai, help karo.",CONTACT,kisi customer care wale se baat karni hai help karo
+Customer support se baat kaise karu? Samajh nhi aa raha.,CONTACT,customer support se baat kaise karu samajh nahi aa raha
+Kya live agent se chat kar sakta hu?,CONTACT,kya live agent se chat kar sakta hu
+"Kisi real person se baat karni hai, kya karna padega?",CONTACT,kisi real person se baat karni hai kya karna padega
+Mujhe support team ke kisi person se baat karwa do please.,CONTACT,mujhe support team ke kisi person se baat karwa do please
+Agent se baat karne ka option kahan milega?,CONTACT,agent se baat karne ka option kahan milega
+Kisi se directly baat karne me help kar sakte ho kya?,CONTACT,kisi se directly baat karne me help kar sakte ho kya
+Customer care ke kisi bande se chat kaise karu?,CONTACT,customer care ke kisi bande se chat kaise karu
+"Ek person se contact karna hai, assist kar do.",CONTACT,ek person se contact karna hai assist kar do
+Customer assistance team se contact kaise karu?,CONTACT,customer assistance team se contact kaise karu
+"Customer support se baat karni hai, connect kara do.",CONTACT,customer support se baat karni hai connect kara do
+"Customer support se kaise baat karu, samajh nhi aa raha h.",CONTACT,customer support se kaise baat karu samajh nahi aa raha h
+Customer care ko call karne ka timing kya hai? Hours bata do.,CONTACT,customer care ko call karne ka timing kya hai hours bata do
+Kya customer care ka koi toll-free number hai?,CONTACT,kya customer care ka koi toll free number hai
+"Mera order kab tak deliver hoga, kaise check karu?",DELIVERY,mera order kab tak deliver hoga kaise check karu
+Delivery ke kaun kaun se options available hain? Bata sakte ho?,DELIVERY,delivery ke kaun kaun se options available hain bata sakte ho
+Mujhe check karna hai mera product kab tak aayega.,DELIVERY,mujhe check karna hai mera product kab tak aayega
+"Package pahunchne me kitna time lagega, ye kahan dekh sakta hu?",DELIVERY,package pahunchne me kitna time lagega ye kahan dekh sakta hu
+Shipping ke available methods kaise check karu?,DELIVERY,shipping ke available methods kaise check karu
+Aap log kaunse delivery options provide karte ho?,DELIVERY,aap log kaunse delivery options provide karte ho
+"Mera order kitne din me aa jayega, please check karne me help karo.",DELIVERY,mera order kitne din me aa jayega please check karne me help karo
+Purchase ki delivery date kahan check karni hai?,DELIVERY,purchase ki delivery date kahan check karni hai
+"Mere paas shipping ke kya options hain, zara bata do.",DELIVERY,mere paas shipping ke kya options hain zara bata do
+Order kab tak milega? Expected time dekhne me help karo.,DELIVERY,order kab tak milega expected time dekhne me help karo
+Available shipping methods dikha do please.,DELIVERY,available shipping methods dikha do please
+"Delivery ke liye kaunse methods hain, kaise pata chalega?",DELIVERY,delivery ke liye kaunse methods hain kaise pata chalega
+Shipment aane me kitna time lagta hai? Check kaise karu?,DELIVERY,shipment aane me kitna time lagta hai check kaise karu
+"Product ki expected delivery kab hai, help chahiye.",DELIVERY,product ki expected delivery kab hai help chahiye
+"Mujhe aapki service ke against complaint file karni hai, kaise karu?",FEEDBACK,mujhe aapki service ke against complaint file karni hai kaise karu
+Kya main consumer complaint register kar sakta hu?,FEEDBACK,kya main consumer complaint register kar sakta hu
+"Aapki company ke against claim/complaint lodge karni hai, help karoge?",FEEDBACK,aapki company ke against claim complaint lodge karni hai help karoge
+Aapki services ke baare me feedback dene ka koi section hai kya?,FEEDBACK,aapki services ke baare me feedback dene ka koi section hai kya
+Aapki company ke against consumer complaint kaise file karu?,FEEDBACK,aapki company ke against consumer complaint kaise file karu
+"Company ke khilaf complaint karni hai, process samajh nahi aa raha.",FEEDBACK,company ke khilaf complaint karni hai process samajh nahi aa raha
+"Aapke product par review likhna hai, kaise submit karu?",FEEDBACK,aapke product par review likhna hai kaise submit karu
+Mujhe company ke liye ek comment/feedback dena hai.,FEEDBACK,mujhe company ke liye ek comment feedback dena hai
+Aapki company ke against consumer complaint register karwani hai.,FEEDBACK,aapki company ke against consumer complaint register karwani hai
+Company ka review likhne me help kar do.,FEEDBACK,company ka review likhne me help kar do
+"Ek service ke baare me apna feedback dena hai, kaise likhu?",FEEDBACK,ek service ke baare me apna feedback dena hai kaise likhu
+Product ka review kaise de sakta hu? Option nahi mil raha.,FEEDBACK,product ka review kaise de sakta hu option nahi mil raha
+"Is product ke liye review likhna hai, kahan post karu?",FEEDBACK,is product ke liye review likhna hai kahan post karu
+Aapki company ke against complaint file karne me help chahiye.,FEEDBACK,aapki company ke against complaint file karne me help chahiye
+"Invoice #85632 nikalna hai, mujhe kya karna hoga?",INVOICE,invoice 85632 nikalna hai mujhe kya karna hoga
+"10 mahine purana bill chahiye, kaise search karu?",INVOICE,10 mahine purana bill chahiye kaise search karu
+Invoice #85632 kahan se find kar sakta hu?,INVOICE,invoice 85632 kahan se find kar sakta hu
+"Rahul wala bill locate karna hai, help kar do.",INVOICE,rahul wala bill locate karna hai help kar do
+Bill #37777 check kaise karu? Samajh nahi aa raha.,INVOICE,bill 37777 check kaise karu samajh nahi aa raha
+Ek baar mera bill #85632 check karwa sakte ho kya?,INVOICE,ek baar mera bill 85632 check karwa sakte ho kya
+Bill #00108 kaise milega?,INVOICE,bill 00108 kaise milega
+Invoice #37777 find karne ke liye kya karna padega?,INVOICE,invoice 37777 find karne ke liye kya karna padega
+"Priya ka invoice mil nahi raha, please dhoond do.",INVOICE,priya ka invoice mil nahi raha please dhoond do
+"Mujhe invoice #12588 chahiye, download karne me help karo.",INVOICE,mujhe invoice 12588 chahiye download karne me help karo
+"Invoice #37777 locate karna hai, kaha milega?",INVOICE,invoice 37777 locate karna hai kaha milega
+Bill #85632 download kaise karu? Steps bata do.,INVOICE,bill 85632 download kaise karu steps bata do
+"Amit ke invoices chahiye, kaise nikalun yaar?",INVOICE,amit ke invoices chahiye kaise nikalun yaar
+"Sneha ka bill check karna hai, kahan se dekhu?",INVOICE,sneha ka bill check karna hai kahan se dekhu
+"Order ORD-58321 me ek product exchange karna hai, kaise hoga?",ORDER,order ord 58321 me ek product exchange karna hai kaise hoga
+"Order ORD-74192 se kuch items remove nahi ho rahe, help karo.",ORDER,order ord 74192 se kuch items remove nahi ho rahe help karo
+"Mujhe ek saath multiple products buy karne hain, kaise order karu?",ORDER,mujhe ek saath multiple products buy karne hain kaise order karu
+"Apna order ORD-62841 locate karna hai, help kar sakte ho?",ORDER,apna order ord 62841 locate karna hai help kar sakte ho
+"Aapke kuch products purchase karne hain, process bata do.",ORDER,aapke kuch products purchase karne hain process bata do
+"Ek item buy karna hai, checkout me help kar do na.",ORDER,ek item buy karna hai checkout me help kar do na
+"Mujhe ek product purchase karna hai, kaise karu?",ORDER,mujhe ek product purchase karna hai kaise karu
+"Order ORD-39517 se kuch products hatane hain, kaise remove honge?",ORDER,order ord 39517 se kuch products hatane hain kaise remove honge
+"ORD-82640 order cancel karna hai, please help.",ORDER,ord 82640 order cancel karna hai please help
+Order ORD-51973 cancel kaise karu? Samajh nhi aa raha.,ORDER,order ord 51973 cancel kaise karu samajh nahi aa raha
+"Order ORD-20486 kab aayega, ETA kaise check karu?",ORDER,order ord 20486 kab aayega eta kaise check karu
+Aapke products kahan se shop/buy kar sakta hu?,ORDER,aapke products kahan se shop buy kar sakta hu
+Order ORD-68312 ka status dikha do please.,ORDER,order ord 68312 ka status dikha do please
+ORD-91735 ka current order status check karwa doge kya?,ORDER,ord 91735 ka current order status check karwa doge kya
+Aap kaun kaunse payment options accept karte ho? Bata do.,PAYMENT,aap kaun kaunse payment options accept karte ho bata do
+"Online payment me issue aa raha hai, report kaise karu?",PAYMENT,online payment me issue aa raha hai report kaise karu
+"Payment methods dekhne hain, please help karo.",PAYMENT,payment methods dekhne hain please help karo
+"Payment me problem hui hai, aapko kaise inform karu?",PAYMENT,payment me problem hui hai aapko kaise inform karu
+Online payment ki dikkat report kahan karni hai?,PAYMENT,online payment ki dikkat report kahan karni hai
+"Payment karte time error aaya, kya main report kar sakta hu?",PAYMENT,payment karte time error aaya kya main report kar sakta hu
+Payment issue ki complaint kahan submit karu?,PAYMENT,payment issue ki complaint kahan submit karu
+Payments me error report karne ka option hai kya?,PAYMENT,payments me error report karne ka option hai kya
+"Payment me issue hai, iske baare me inform kaise karna hai?",PAYMENT,payment me issue hai iske baare me inform kaise karna hai
+Payment error report karne me assistance chahiye.,PAYMENT,payment error report karne me assistance chahiye
+"Payment issue kaise report karu, mujhe process nahi pata.",PAYMENT,payment issue kaise report karu mujhe process nahi pata
+"Online payment me problem aa rahi hai, report karne me help karo.",PAYMENT,online payment me problem aa rahi hai report karne me help karo
+Aapke payment ke saare methods ki list chahiye.,PAYMENT,aapke payment ke saare methods ki list chahiye
+"Payment karte waqt issue aa raha hai, kisko inform karu?",PAYMENT,payment karte waqt issue aa raha hai kisko inform karu
+"Apne refund ka status check karna hai, kaise dekhu?",REFUND,apne refund ka status check karna hai kaise dekhu
+"Aapki money-back guarantee ke baare me jaanna hai, details kahan milengi?",REFUND,aapki money back guarantee ke baare me jaanna hai details kahan milengi
+Refund policy check karne me help kar do please.,REFUND,refund policy check karne me help kar do please
+Kin situations me refund request kar sakte hain? Batao.,REFUND,kin situations me refund request kar sakte hain batao
+"Refund ka status abhi kya hai, check ho sakta hai?",REFUND,refund ka status abhi kya hai check ho sakta hai
+Kaunse cases me paise wapas maang sakte hain?,REFUND,kaunse cases me paise wapas maang sakte hain
+"Refund ke status me koi update aaya hai kya, kahan check karu?",REFUND,refund ke status me koi update aaya hai kya kahan check karu
+"Maine is order ke liye ₹1,299 pay kiye the, mujhe refund chahiye.",REFUND,maine is order ke liye 1 299 pay kiye the mujhe refund chahiye
+Apne paise wapas lene ke liye request kahan karu?,REFUND,apne paise wapas lene ke liye request kahan karu
+"Refund kin conditions me mil sakta hai, details dekhni hain.",REFUND,refund kin conditions me mil sakta hai details dekhni hain
+Refund track kaise karu? Abhi tak update nahi mila.,REFUND,refund track kaise karu abhi tak update nahi mila
+Paise wapas lene ke liye compensation/refund kaise milega?,REFUND,paise wapas lene ke liye compensation refund kaise milega
+Reimbursement receive karne ke liye kya process hai?,REFUND,reimbursement receive karne ke liye kya process hai
+Refund kin situations me request kar sakta hu? Please batao.,REFUND,refund kin situations me request kar sakta hu please batao
+"Mera naya delivery address add karna hai, kaise set karu?",SHIPPING,mera naya delivery address add karna hai kaise set karu
+Naya shipping address valid kyu nahi ho raha? Set nahi kar paa raha.,SHIPPING,naya shipping address valid kyu nahi ho raha set nahi kar paa raha
+"Shipping address submit nahi ho raha hai, kya karu?",SHIPPING,shipping address submit nahi ho raha hai kya karu
+"Ek second delivery address add karna hai, help chahiye.",SHIPPING,ek second delivery address add karna hai help chahiye
+Apna new delivery address kaise set karu? Samajh nhi aa raha.,SHIPPING,apna new delivery address kaise set karu samajh nahi aa raha
+"Shipping address modify karna hai, please help karo.",SHIPPING,shipping address modify karna hai please help karo
+Delivery address set karne ka process bata do.,SHIPPING,delivery address set karne ka process bata do
+Delivery address edit karne ka option kahan hai?,SHIPPING,delivery address edit karne ka option kahan hai
+"Delivery address add karna hai, assist kar do.",SHIPPING,delivery address add karna hai assist kar do
+Kya main koi different delivery address set kar sakta hu?,SHIPPING,kya main koi different delivery address set kar sakta hu
+Secondary shipping address set karne me problem aa rahi hai.,SHIPPING,secondary shipping address set karne me problem aa rahi hai
+"Apna delivery address edit karne ki koshish kar raha hu, help chahiye.",SHIPPING,apna delivery address edit karne ki koshish kar raha hu help chahiye
+Mujhe ek alag delivery address enter karna hai.,SHIPPING,mujhe ek alag delivery address enter karna hai
+"Mera address edit karna hai, thodi help kar do.",SHIPPING,mera address edit karna hai thodi help kar do
+"Company newsletter ki subscription cancel karni hai, kaise karu?",SUBSCRIPTION,company newsletter ki subscription cancel karni hai kaise karu
+"Mujhe company ka newsletter receive karna hai, kya karna hoga?",SUBSCRIPTION,mujhe company ka newsletter receive karna hai kya karna hoga
+Company newsletter subscription band karne ka process batao.,SUBSCRIPTION,company newsletter subscription band karne ka process batao
+Corporate newsletter se unsubscribe kahan se karu?,SUBSCRIPTION,corporate newsletter se unsubscribe kahan se karu
+Aapke newsletter subscription ke baare me thoda detail chahiye.,SUBSCRIPTION,aapke newsletter subscription ke baare me thoda detail chahiye
+"Newsletter subscription cancel karni hai, help kar do please.",SUBSCRIPTION,newsletter subscription cancel karni hai help kar do please
+Company newsletter se unsubscribe kaise karu?,SUBSCRIPTION,company newsletter se unsubscribe kaise karu
+"Newsletter receive karna hai, uske liye kya steps hain?",SUBSCRIPTION,newsletter receive karna hai uske liye kya steps hain
+Aapke newsletter ka subscription cancel kaise kar sakta hu?,SUBSCRIPTION,aapke newsletter ka subscription cancel kaise kar sakta hu
+"Mujhe newsletter chahiye, subscribe karne me help karoge?",SUBSCRIPTION,mujhe newsletter chahiye subscribe karne me help karoge
+Company newsletter ki subscription band karni hai.,SUBSCRIPTION,company newsletter ki subscription band karni hai
+"Apna newsletter subscription cancel karwana hai, kaise hoga?",SUBSCRIPTION,apna newsletter subscription cancel karwana hai kaise hoga
+Company newsletter subscription ke baare me jaanna hai.,SUBSCRIPTION,company newsletter subscription ke baare me jaanna hai
+"Mere newsletter subscription ka status kya hai, check kar do.",SUBSCRIPTION,mere newsletter subscription ka status kya hai check kar do
