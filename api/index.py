@@ -8,7 +8,7 @@ from email.message import Message
 from http import HTTPStatus
 from io import BytesIO
 from pathlib import Path
-from urllib.parse import quote, unquote, urlparse
+from urllib.parse import parse_qsl, quote, unquote, urlencode, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
@@ -42,6 +42,18 @@ def _bootstrap():
 _bootstrap()
 
 
+def _original_path(url):
+    """Vercel may pass the rewrite target (/api/index) instead of the visitor's address,
+    so vercel.json sends the real path in ?__path= and it is restored here."""
+    query = urlparse(url).query
+    pairs = parse_qsl(query, keep_blank_values=True)
+    real = [v for k, v in pairs if k == "__path"]
+    if not real:
+        return url
+    rest = urlencode([(k, v) for k, v in pairs if k != "__path"])
+    return "/" + quote(real[0].lstrip("/")) + ("?" + rest if rest else "")
+
+
 class _Handler:
     """Looks like http.server's handler to core.dispatch(): .path, .headers, .rfile."""
 
@@ -49,6 +61,7 @@ class _Handler:
         self.path = environ.get("RAW_URI") or (environ.get("PATH_INFO", "/") + ("?" + environ["QUERY_STRING"] if environ.get("QUERY_STRING") else ""))
         if "?" not in self.path and environ.get("QUERY_STRING"):
             self.path += "?" + environ["QUERY_STRING"]
+        self.path = _original_path(self.path)
         self.headers = Message()
         for k, v in environ.items():
             if k.startswith("HTTP_"):
