@@ -33,7 +33,8 @@ def health():
     if ML_INPROCESS:
         try:
             model, T, thresholds, _ = _inproc()._load()
-            return {"status": "ok", "model_loaded": True, "categories": [str(c) for c in model.classes_], "temperature": T}
+            return {"status": "ok", "model_loaded": True, "categories": [str(c) for c in model.classes_], "temperature": T,
+                    "n_features": len(model.steps[0][1].vocabulary_), "thresholds": thresholds}
         except Exception:
             return None
     try:

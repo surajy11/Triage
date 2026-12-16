@@ -4,3 +4,4 @@ scikit-learn==1.9.1
 scipy
 numpy
 joblib
+pymongo==4.15.5

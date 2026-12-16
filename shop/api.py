@@ -1,5 +1,5 @@
 """Read-only JSON API (session cookie auth). Documented in docs/API.md."""
-from . import ml_client
+from . import atlas, ml_client
 from .core import route, json_response, HTTPError
 
 
@@ -10,7 +10,8 @@ def _rows(cur):
 @route("GET", r"/api/health")
 def health(req):
     ml = ml_client.health()
-    return json_response({"web": "ok", "ml_service": "ok" if ml and ml.get("status") == "ok" else "unavailable"})
+    return json_response({"web": "ok", "ml_service": "ok" if ml and ml.get("status") == "ok" else "unavailable",
+                          "storage": "mongodb-atlas" if atlas.ENABLED else "local"})
 
 
 @route("GET", r"/api/products")

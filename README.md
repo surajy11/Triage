@@ -56,19 +56,27 @@ Model comparison, feature selection and SVD results are in `reports/model_compar
 - Fit every transformer and the model on the training split only.
 - Choose the temperature and thresholds on validation data only; report on test data only.
 
-## Deploy on Vercel
-The repo is ready to deploy as is (entry point `api/index.py`, config `vercel.json`, slim `requirements.txt`).
+## Deploy on Vercel with MongoDB Atlas
 
-    npm i -g vercel
-    vercel            # run inside this folder, accept the defaults (Framework: Other)
-    vercel --prod
+1. **Atlas:** create a free cluster. Under *Database Access* add a database user. Under *Network Access*
+   add `0.0.0.0/0` (Vercel has no fixed IP, so use a long password). Under *Connect -> Drivers* copy the connection string.
+2. **GitHub:** push this folder to a repository (keep it private; `shop/data/shop.db` contains account data).
+3. **Vercel:** import the repository at vercel.com/new (Framework: Other) and add these Environment Variables:
 
-Or push the folder to GitHub and import it at vercel.com/new.
+| Name | Value |
+|---|---|
+| `MONGODB_URI` | `mongodb+srv://USER:PASSWORD@cluster.../?retryWrites=true&w=majority` |
+| `ADMIN_PASSWORD` | your own, 8+ characters with letters and numbers |
+| `ADMIN_EMAIL` | optional, default `admin@shop.local` |
+| `DEMO_PASSWORD` | recommended, replaces the public default |
 
-Notes
-- The ML model runs inside the web function (no separate ML service). Local run is unchanged: `python -m shop.run`.
-- Vercel's disk is read-only except `/tmp`, so the SQLite database (`shop/data/shop.db`) and uploaded images are copied
-  to `/tmp` on each cold start. Orders, tickets, sign-ups and admin uploads made on the live site are NOT permanent
-  and can reset. For real use, move the database to a hosted one (Postgres / Turso).
-- Optional environment variables (Project Settings -> Environment Variables): `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `DEMO_EMAIL`, `DEMO_PASSWORD`.
-- Training / notebooks / Streamlit need `pip install -r requirements-dev.txt`.
+4. Deploy, then open `/api/health`. It should show `"storage": "mongodb-atlas"`.
+
+**How data is stored.** The app still runs its queries on SQLite. Atlas keeps the permanent copy: the whole database
+compressed in `shopsphere.state`, and admin image uploads in `shopsphere.uploads`. You will not see separate
+products/orders collections. Changes are saved one at a time, which suits a demo or college project, not heavy traffic.
+
+**Reset the live data:** delete the `shopsphere` database in Atlas and redeploy.
+`ADMIN_EMAIL`, `ADMIN_PASSWORD` and `DEMO_PASSWORD` are applied only when Atlas is empty.
+
+Local run is unchanged: `python -m shop.run`. Training, notebooks and Streamlit need `pip install -r requirements-dev.txt`.

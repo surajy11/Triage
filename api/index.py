@@ -3,16 +3,18 @@ Local development is unchanged:  python -m shop.run
 """
 import shutil
 import sys
+import traceback
 from email.message import Message
 from http import HTTPStatus
 from io import BytesIO
 from pathlib import Path
+from urllib.parse import quote, unquote, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from shop import core, customer, help_center, api as _api, admin   # noqa: F401,E402  (importing registers the routes)
+from shop import atlas, core, customer, help_center, api as _api, admin   # noqa: F401,E402  (importing registers the routes)
 from shop.config import DB_PATH, UPLOAD_DIR, SHOP_DIR              # noqa: E402
 from shop.db import init_db, connect                               # noqa: E402
 from shop.seed import seed, seed_demo_orders                       # noqa: E402
@@ -58,8 +60,28 @@ class _Handler:
         self.rfile = environ.get("wsgi.input") or BytesIO()
 
 
+def _plain(start_response, status, text):
+    body = text.encode()
+    start_response(status, [("Content-Type", "text/plain; charset=utf-8"), ("Content-Length", str(len(body)))])
+    return [body]
+
+
+def _dispatch(handler, method):
+    """Run one request, keeping the local database in step with MongoDB Atlas."""
+    path = unquote(urlparse(handler.path).path)
+    if not atlas.ENABLED or path.startswith(("/static/", "/reports/fig/")):
+        return core.dispatch(handler, method)
+    if path.startswith("/uploads/"):
+        atlas.fetch_upload(path[9:])
+        return core.dispatch(handler, method)
+    if method == "GET":
+        atlas.refresh()
+        return core.dispatch(handler, method)
+    with atlas.write():
+        return core.dispatch(handler, method)
+
+
 def app(environ, start_response):
-    from urllib.parse import quote
     method = environ.get("REQUEST_METHOD", "GET").upper()
     if method == "HEAD":
         method = "GET"
@@ -67,7 +89,14 @@ def app(environ, start_response):
         body = b"Method not allowed"
         start_response("405 Method Not Allowed", [("Content-Type", "text/plain"), ("Content-Length", str(len(body)))])
         return [body]
-    resp = core.dispatch(_Handler(environ), method)
+    try:
+        resp = _dispatch(_Handler(environ), method)
+    except atlas.Busy:
+        return _plain(start_response, "503 Service Unavailable", "The store is busy. Please try again in a few seconds.")
+    except Exception:
+        traceback.print_exc(file=sys.stderr)              # details appear in Vercel -> Logs
+        return _plain(start_response, "503 Service Unavailable",
+                      "Database is not reachable or not set up. Check the Vercel logs, MONGODB_URI, ADMIN_PASSWORD and Atlas Network Access.")
     secure = "; Secure" if environ.get("HTTP_X_FORWARDED_PROTO", "https") == "https" else ""
     headers = list(resp.headers) + list(core.SECURITY_HEADERS)
     for name, value, max_age, httponly in getattr(resp, "cookies", []):
