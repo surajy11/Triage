@@ -37,6 +37,24 @@ def is_urgent(text: str) -> bool:
     return bool(words & (URGENT_WORDS | ESCALATE_WORDS))
 
 
+# The model always picks one of its 11 categories, even for unrelated text, so check the topic first.
+SHOP_WORDS = re.compile(r"\b(?:order|orders|ordered|ord\d+|cancel\w*|refund\w*|return\w*|replace\w*|exchange|pay|paid|payment\w*|"
+    r"money|deduct\w*|charge\w*|fees?|price|cost|bill\w*|invoices?|deliver\w*|ship\w*|courier|parcel|package|track\w*|"
+    r"arriv\w*|received?|delay\w*|late|address\w*|account|profile|password|log ?in|sign ?(?:in|up)|register\w*|"
+    r"subscri\w*|newsletter|contact\w*|customer|support|care|service|agent|human|person|operator|representative|someone|"
+    r"complain\w*|claim|feedback|review|products?|items?|purchase\w*|bought|buy\w*|stock|cart|checkout|coupon|discount|"
+    r"offer|warranty|damag\w*|broken|defect\w*|wrong|fraud|hacked|otp|upi|card|wallet|bank|cod|"
+    r"restitution|reimburs\w*|rebate\w*|reabte\w*|paym\w*|payent|reclamation|assistant|comment\w*|regist\w*|feed\w*|"
+    r"pin|pwd|pass ?code|user|penalt\w*|terminat\w*|fines?|withdraw\w*|exit|accounts?|articles?|speak|talk|baat|details|"
+    r"subscription|notification\w*|signup|signin|log\w*in|consumer|issues?|problems?|goods|sav\w*|compensation|status|"
+    r"paisa|paise|paisay|wapas|vapas|saman|samaan|shikayat|khata|bhugtan|mangwaya|kharid\w*)\b", re.I)
+
+
+def in_scope(text: str) -> bool:
+    """True if the message is about shopping or customer support."""
+    return bool(SHOP_WORDS.search(text or "")) or is_urgent(text)
+
+
 def order_context(conn, order, category):
     """Facts from our own records about the linked order (never from the ML model)."""
     if not order:
@@ -162,6 +180,12 @@ def chatbot_reply(conn, user, text: str, order_code: str = "") -> dict:
     if len(text) > MAX_LEN:
         raise TicketError(f"Please keep your message under {MAX_LEN} characters.")
 
+    if not in_scope(text):                           # e.g. "binary search code": no prediction, no ticket
+        return {"ok": True, "handled_by": "bot", "urgency": "low", "category": None,
+                "team": None, "confidence": None, "order_code": None,
+                "reply": ("Sorry, I can only help with ShopSphere questions such as orders, delivery, payments, "
+                          "refunds, cancellations and your account. Please ask about one of these.")}
+
     order = None
     if user:
         code = (order_code or "").strip()
@@ -191,7 +215,7 @@ def chatbot_reply(conn, user, text: str, order_code: str = "") -> dict:
             "team": res["team"],
             "confidence": round(float(res["confidence"]), 2),
             "order_code": order["order_code"] if order else None,
-            "reply": _bot_answer(conn, cat, order),
+            "reply": _bot_answer(conn, cat or "", order),
         }
 
     # High urgency (or ML service offline) -> escalate to a human customer support specialist
