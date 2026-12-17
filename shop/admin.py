@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 
 from . import ml_client, orders, support
 from .config import REPORTS_DIR, ROOT, UPLOAD_DIR, MAX_UPLOAD_BYTES
-from .core import route, html_response, redirect, HTTPError
+from .core import route, html_response, redirect, HTTPError, json_response
 from .db import now, audit
 from . import security
 from .views import (esc, inr, csrf, admin_layout, fmt_dt, order_badge, ticket_badge, urgency_badge, badge, hbar, donut, line_chart,
@@ -225,6 +225,23 @@ def get_ticket(req, code):
     if not t:
         raise HTTPError(404, "Ticket not found.")
     return t
+
+
+@route("GET", r"/admin/urgent-alerts", auth="admin")
+def admin_urgent_alerts(req):
+    """High-urgency open tickets still waiting for a person to reply (polled by static/alerts.js)."""
+    rows = req.conn.execute(
+        "SELECT t.ticket_code, t.original_query, t.assigned_team, t.urgency, u.name, "
+        "  (SELECT COALESCE(MAX(id),0) FROM support_replies WHERE ticket_id=t.id AND author_role='customer') AS last_customer, "
+        "  (SELECT COALESCE(MAX(id),0) FROM support_replies WHERE ticket_id=t.id AND author_role='admin' "
+        "     AND author_id IS NOT NULL AND is_internal=0) AS last_staff "
+        "FROM support_tickets t JOIN users u ON u.id=t.user_id "
+        "WHERE t.ticket_status!='resolved' ORDER BY t.id DESC").fetchall()
+    waiting = [r for r in rows if (str(r["urgency"]).lower() == "high" or support.is_urgent(r["original_query"]))
+               and (not r["last_staff"] or r["last_customer"] > r["last_staff"])]
+    return json_response({"tickets": [
+        {"code": r["ticket_code"], "customer": r["name"], "team": r["assigned_team"],
+         "text": r["original_query"][:140], "key": f'{r["ticket_code"]}:{r["last_customer"]}'} for r in waiting]})
 
 
 @route("GET", r"/admin/tickets/(?P<code>TKT-\d{6})", auth="admin")

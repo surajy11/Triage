@@ -282,7 +282,7 @@ def admin_layout(req, title: str, body: str, active: str = "") -> str:
 <aside class="side"><a class="logo" href="/admin">🛠️ <span>{STORE_NAME} Admin</span></a><nav>{side}</nav>
 <div class="side-foot"><a href="/">← View store</a><form method="post" action="/logout">{csrf(req)}<button class="linkbtn">Log out ({esc(req.user["name"])})</button></form></div></aside>
 <section class="adm-main"><header class="adm-top"><h1>{esc(title)}</h1></header>{flash_html(req)}<div class="adm-body">{body}</div></section>
-<script src="/static/app.js"></script></body></html>"""
+<script src="/static/app.js"></script><script src="/static/alerts.js"></script></body></html>"""
 
 
 def table(headers, rows, cls="tbl") -> str:

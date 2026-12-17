@@ -1,6 +1,6 @@
 # ShopSphere: E-commerce store with AI support triage
 
-A complete demo e-commerce website whose **Help & Support** is powered by your existing
+A complete e-commerce website whose **Help & Support** is powered by your existing
 **Confidence-Aware Support Ticket Triage** model (TF-IDF + Logistic Regression, temperature scaling T = 0.313,
 category thresholds, team mapping). Your ML code in `src/` and the trained files in `models/` are **not modified or retrained**.
 
