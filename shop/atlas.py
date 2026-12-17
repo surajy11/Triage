@@ -29,6 +29,7 @@ UPLOAD_NAME = re.compile(r"^[a-f0-9]{20}\.(png|jpg|webp)$")
 _mutex = threading.RLock()
 _database = None
 _version = None                          # version of the local SQLite file
+_saved = set()                           # image names known to be in Atlas already
 
 
 class Busy(Exception):
@@ -75,6 +76,8 @@ def _pull():
         return False
     if head["version"] != _version:
         doc = state.find_one({"_id": "db"})
+        if doc is None:                  # deleted between the two reads
+            return False
         tmp = DB_PATH.with_suffix(".new")
         tmp.write_bytes(gzip.decompress(doc["data"]))
         os.replace(tmp, DB_PATH)
@@ -125,17 +128,20 @@ def write():
         refresh()
         with _lock():
             _pull()
+            version = _version
+            if version is None:
+                raise RuntimeError("The database is missing in Atlas.")
             before = hashlib.sha256(DB_PATH.read_bytes()).digest()
             try:
                 yield
                 _save_new_uploads()
                 if hashlib.sha256(DB_PATH.read_bytes()).digest() != before:
                     result = _db()["state"].update_one(
-                        {"_id": "db", "version": _version},
-                        {"$set": {"version": _version + 1, "data": _snapshot()}})
+                        {"_id": "db", "version": version},
+                        {"$set": {"version": version + 1, "data": _snapshot()}})
                     if result.matched_count != 1:
                         raise RuntimeError("The database changed while saving.")
-                    _version += 1
+                    _version = version + 1
             except BaseException:
                 _version = None          # local copy may differ from Atlas: download again next time
                 raise
@@ -144,10 +150,15 @@ def write():
 def _save_new_uploads():
     if not UPLOAD_DIR.is_dir():
         return
+    names = {f.name for f in UPLOAD_DIR.iterdir() if UPLOAD_NAME.match(f.name)} - _saved
+    if not names:
+        return
     uploads = _db()["uploads"]
-    for f in UPLOAD_DIR.iterdir():
-        if UPLOAD_NAME.match(f.name) and not uploads.find_one({"_id": f.name}, {"_id": 1}):
-            uploads.insert_one({"_id": f.name, "data": f.read_bytes()})
+    # One query for all names, instead of one round trip per image.
+    _saved.update(d["_id"] for d in uploads.find({"_id": {"$in": list(names)}}, {"_id": 1}))
+    for name in names - _saved:
+        uploads.insert_one({"_id": name, "data": (UPLOAD_DIR / name).read_bytes()})
+        _saved.add(name)
 
 
 def fetch_upload(name: str):
